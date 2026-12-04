@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name: Monika V** | | **Reg. No.: 212225100028** | |
+| **Name:Amrita B S** | | **Reg. No.: 212225100002** | |
 |---|---|---|---|
 | **Date: 02/12/2026** | | **Batch / Section: 26OD2200** | |
 
